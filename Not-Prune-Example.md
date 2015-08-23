@@ -1,6 +1,6 @@
 # Not-Prune Example
 ---
-If you would like to only specify the fields you do not want included in the object, you can prefix each dot-notation property with a "!" symbol. This tells dotprune to keep everything but this property
+If you would like to only specify the fields you do not want included in the object, you can prefix each dot-notation property with a "!" symbol. This tells dotprune to keep everything but this property. You cannot combine Not-prunes with regular prunes. If a not-prune is specified, all regular prunes in the array will be ignored.
 
 
 ##### JavaScript
