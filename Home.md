@@ -6,4 +6,9 @@ dotprune is a simple tool that allows you remove unwanted properties from javasc
 
 # Usage
 ---
+* [Change Log](https://github.com/bhoriuchi/dotprune/wiki/Change-Log)
+* [Home](https://github.com/bhoriuchi/dotprune/wiki)
 * [Install](https://github.com/bhoriuchi/dotprune/wiki/Install)
+* [Non-Destructive](https://github.com/bhoriuchi/dotprune/wiki/Non-Destructive-Prune)
+* [Basic Example](https://github.com/bhoriuchi/dotprune/wiki/Basic-Example)
+* [Not-Prune Example](https://github.com/bhoriuchi/dotprune/wiki/Not-Prune-Example)
