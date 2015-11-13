@@ -5,3 +5,4 @@
 * [Non-Destructive Prune](https://github.com/bhoriuchi/dotprune/wiki/Non-Destructive-Prune)
 * [Prune Example](https://github.com/bhoriuchi/dotprune/wiki/Basic-Example)
 * [Not-Prune Example](https://github.com/bhoriuchi/dotprune/wiki/Not-Prune-Example)
+* [Examples](https://github.com/bhoriuchi/dotprune/wiki/Examples)
